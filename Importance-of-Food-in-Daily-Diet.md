@@ -11,7 +11,7 @@ The demand for different services was going on increasing every day. There is a 
 
 People can order food with the help of food delivery applications. Food delivery services are available anytime and anywhere, which is favourable for all the people in the world. Food delivery services are becoming famous as the use of it is increasing in the daily life of people. People are becoming health conscious, so the awareness among the people was helpful in increasing online food delivery services. Many mobile technologies are introduced which provide the benefit in online food delivery services. Earlier, there was many up and down in the field of food delivery services due to some reasons, Despite up and down the food delivery market has grown 200% till 2018 and Ubereats is located in the 250 cities and going on increasing.
 
-Why Food Delivery Applications Are Best
+## Why Food Delivery Applications Are Best
 
 The contact number provided by the restaurant for contacting them can be continuously going on busy due to which the customer feels like an ordering delivery could be a hassle. Sometimes due to the busy schedule of the restaurant manager, the customer's phone is put on hold which is not good for the customer. So the online ordering and delivering applications are the best way for the customer to order the food. The user using the online application for ordering the food does not need to call anyone or wait for getting answered by someone they can easily just place the order which is available on the menu provided by the restaurant online.
 
@@ -19,10 +19,10 @@ Foodie doesn’t just like the food but they “Love” the food. Food applicati
 
 On-demand food delivery application companies mainly focus on delivery speed, food quality, customer relationship management, adaptability, and procuring other small companies to build their own market share, technology upgrade, increase the ROI, and continuous improvement in business enhancement.
 
-The Best Food Delivery Application for Online Delivery
+## The Best Food Delivery Application for Online Delivery
 
 UberFRESH was launched in August 2014 and later renamed as UberEATS in 2015. UberEATS is the standalone app and it is owned by Uber. Ubereats was the first launch in the U.S markets like Chicago, Houston, Los Angeles, and San Francisco. Ubereats provide the best food delivery platform. It has many options for choosing a restaurant or cuisine.
 
 There is a fairly simple format of Ubereats that the orders are prepaid and packed well before a driver arrives. Ubereats allows the customers to place the order through the app and the order is collected by the driver from the restaurant. Ubereats uses a "closed-bag" model, an order is not opened by the driver just the driver has to deliver the meal to the destination. Ubereats offer the discount to the customer on its first order. It provides the options like in-app wallets to make payment easily, GPS linked dashboard can be used to have the updated with the status, it provides the customer the best and secure payment option,  etc. 
 
-Customers are found of innovations in the food industry. Ubereats is more successful than uber. According to the report new york times, Ubereats is operated in 200 cities in the whole world. ubereats clone is the on-demand food delivery app. All the features and functionality of Ubereats clone is similar to the Ubereats. Many apps work similar to Ubereats apps which are Ubereats clone app, Sona food is the example of Ubereats clone application.
+Customers are found of innovations in the food industry. Ubereats is more successful than uber. According to the report new york times, Ubereats is operated in 200 cities in the whole world. [ubereats clone](https://www.appemporio.com/ubereats-clone/) is the on-demand food delivery app. All the features and functionality of Ubereats clone is similar to the Ubereats. Many apps work similar to Ubereats apps which are Ubereats clone app, Sona food is the example of Ubereats clone application.
